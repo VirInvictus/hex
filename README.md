@@ -98,6 +98,10 @@ Milestones 1-3 plus the social layer and spell data: vitals and status area, roo
 - [Quow's Cow Bar](http://quow.co.uk/minimap.php) and its database, which is the center of gravity of Discworld tooling.
 - The Discworld MUD's own [GMCP documentation](https://discworld.starturtle.net/lpc/playing/documentation.c?path=/concepts/gmcp).
 
+## Reporting issues
+
+Use the [issue tracker](https://github.com/VirInvictus/hex/issues) for reproducible defects. Include the project version, relevant environment details and reproduction steps; remove credentials and private data from logs or examples.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). The bundled `logo.svg` is a placeholder.
